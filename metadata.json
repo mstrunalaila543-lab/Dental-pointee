@@ -1,0 +1,6 @@
+{
+  "name": "Dental Point & Implant Centre",
+  "description": "Dental Point & Implant Centre in Alokar Mor, Rajshahi, led by Dr. Biswarup Mukherjee (BDS, PGT). Comprehensive general dentistry, root canal treatment, oral surgery, and dental implants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

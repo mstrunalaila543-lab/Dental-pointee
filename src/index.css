@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-primary: #087f83;
+  --color-teal-dark: #066568;
+  --color-mint-soft: #ddf4f1;
+  --color-mint-tint: #eef8f7;
+  --color-navy-ink: #102c3a;
+  --color-body-ink: #253744;
+  --color-muted-ink: #526775;
+  --color-surface-light: #f6fafa;
+  --color-line-subtle: #e0ebea;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-body-ink);
+    background-color: #ffffff;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-navy-ink);
+    text-wrap: balance;
+  }
+}
+
+/* Custom smooth scrollbar hide for horizontal service strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
